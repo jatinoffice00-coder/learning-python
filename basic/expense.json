@@ -1,0 +1,30 @@
+[
+    {
+        "Expense name": "Manchurian",
+        "Amount": "500",
+        "Category": "Food",
+        "Date": "2026-12-04T03:13:13.658508",
+        "ID": 1
+    },
+    {
+        "Expense name": "Macbook",
+        "Amount": "1000",
+        "Category": "Laptops",
+        "Date": "2026-12-04T03:21:44.202930",
+        "ID": 2
+    },
+    {
+        "Expense name": "Vivo T3 Lite",
+        "Amount": "100",
+        "Category": "Mobile Phone",
+        "Date": "2026-12-04T03:22:50.323444",
+        "ID": 3
+    },
+    {
+        "Expense name": "MARQ",
+        "Amount": "50",
+        "Category": "Monitor",
+        "Date": "2026-12-04T03:25:43.268025",
+        "ID": 4
+    }
+]
